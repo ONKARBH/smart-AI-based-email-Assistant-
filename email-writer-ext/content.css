@@ -1,0 +1,24 @@
+/* content.css - small styling for the injected button */
+.ai-reply-btn {
+  cursor: pointer;
+  user-select: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 16px;
+  background: #1a73e8; /* Gmail-like blue */
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover & active feedback */
+.ai-reply-btn:hover {
+  filter: brightness(0.95);
+}
+
+.ai-reply-btn[aria-disabled="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
